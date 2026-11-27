@@ -75,3 +75,24 @@
     inte fail?
     seg test methods
     pcmt imp kernel impro?
+20261119-20261127
+    sql max salary worker of each department
+    py time block freq count
+    py 
+    bash 10th line
+    medicine bright bio
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
